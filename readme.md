@@ -125,11 +125,6 @@ class JeevanPrem:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jeevanprem&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jeevanprem&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/>
-
 <img width="70%" src="https://streak-stats.demolab.com?user=jeevanprem&theme=tokyonight&hide_border=true" />
 
 </div>
@@ -144,15 +139,6 @@ class JeevanPrem:
 
 </div>
 
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jeevanprem&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" width="100%" />
-
-</div>
 
 ---
 
