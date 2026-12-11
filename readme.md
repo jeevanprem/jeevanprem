@@ -89,19 +89,12 @@ class JeevanPrem:
 
 ## 🚀 Featured Projects
 
-<div align="center">
 
-<a href="https://github.com/jeevanprem/NPTEL-Data-Science-For-Engineers">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jeevanprem&repo=NPTEL-Data-Science-For-Engineers&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/jeevanprem/Hospital-Management-System-Vue">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jeevanprem&repo=Hospital-Management-System-Vue&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/jeevanprem/kecbolgs">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jeevanprem&repo=kecbolgs&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
+| Repository | Description | Links |
+| :--- | :--- | :--- |
+| **[NPTEL-Data-Science-For-Engineers](https://github.com/jeevanprem/NPTEL-Data-Science-For-Engineers)** | Coursework, assignments, and Data Science notebooks from NPTEL. | [![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/jeevanprem/NPTEL-Data-Science-For-Engineers) |
+| **[Hospital-Management-System-Vue](https://github.com/jeevanprem/Hospital-Management-System-Vue)** | Full-stack hospital management web application built with Vue.js. | [![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/jeevanprem/Hospital-Management-System-Vue) |
+| **[kecbolgs](https://github.com/jeevanprem/kecbolgs)** | College blogging platform built for sharing articles and campus updates. | [![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/jeevanprem/kecbolgs) |>
 
 ### 🛠️ Other Notable Builds
 
@@ -132,8 +125,8 @@ class JeevanPrem:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jeevanprem&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanprem&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jeevanprem&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jeevanprem&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/>
 
@@ -147,7 +140,7 @@ class JeevanPrem:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jeevanprem/jeevanprem/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jeevanprem&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" width="100%" />
 
 </div>
 
